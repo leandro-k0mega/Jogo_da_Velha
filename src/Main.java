@@ -37,18 +37,42 @@ public class Main {
             jogadas++;
 
             if(jogadas >= 5 && tabuleiro[i][0] == jogadorAtual && tabuleiro[i][1] == jogadorAtual && tabuleiro[i][2] == jogadorAtual){
+                for(i = 0; i < 3; i++){
+                    for(j = 0; j < 3; j++) {
+                        System.out.print("|" + tabuleiro[i][j] + "|");
+                    }
+                    System.out.println();
+                }
                 System.out.println("O jogador " + jogadorAtual + " ganhou essa partida!");
                 break;
             }
             else if(jogadas >= 5 && tabuleiro[0][j] == jogadorAtual && tabuleiro[1][j] == jogadorAtual && tabuleiro[2][j] == jogadorAtual){
+                for(i = 0; i < 3; i++){
+                    for(j = 0; j < 3; j++) {
+                        System.out.print("|" + tabuleiro[i][j] + "|");
+                    }
+                    System.out.println();
+                }
                 System.out.println("O jogador " + jogadorAtual + " ganhou essa partida!");
                 break;
             }
             else if(jogadas >= 5 && tabuleiro[0][0] == jogadorAtual && tabuleiro[1][1] == jogadorAtual && tabuleiro[2][2] == jogadorAtual){
+                for(i = 0; i < 3; i++){
+                    for(j = 0; j < 3; j++) {
+                        System.out.print("|" + tabuleiro[i][j] + "|");
+                    }
+                    System.out.println();
+                }
                 System.out.println("O jogador " + jogadorAtual + " ganhou essa partida!");
                 break;
             }
             else if(jogadas >= 5 && tabuleiro[0][2] == jogadorAtual && tabuleiro[1][1] == jogadorAtual && tabuleiro[2][0] == jogadorAtual){
+                for(i = 0; i < 3; i++){
+                    for(j = 0; j < 3; j++) {
+                        System.out.print("|" + tabuleiro[i][j] + "|");
+                    }
+                    System.out.println();
+                }
                 System.out.println("O jogador " + jogadorAtual + " ganhou essa partida!");
                 break;
             }
