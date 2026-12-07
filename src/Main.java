@@ -49,7 +49,8 @@ public class Main {
                 break;
             }
             else if(jogadas >= 5 && tabuleiro[0][2] == jogadorAtual && tabuleiro[1][1] == jogadorAtual && tabuleiro[2][0] == jogadorAtual){
-
+                System.out.println("O jogador " + jogadorAtual + " ganhou essa partida!");
+                break;
             }
 
             jogadorAtual = (jogadorAtual == 'X') ? 'O' : 'X';
